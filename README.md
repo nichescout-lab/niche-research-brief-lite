@@ -17,7 +17,13 @@ Copy `SKILL.md` into a folder named `niche-research-brief-lite` in your agent's 
 - "Check Arabic voice-over services on two platforms."
 
 ## Lite vs full
-This version covers the core rules and a short output format. **Full version coming soon (paid).** It will add a per-signal reference table, query discipline with worked examples, a field-by-field source table, scoring rules, depth modes and a longer self-check.
+This version covers the core rules and a short output format. The full version is on Agensi, $5:
+
+https://www.agensi.io/skills/niche-research-brief-evidence-based-market-research
+
+It adds a per-signal reference table, query discipline with worked examples, a field-by-field source table, scoring rules, depth modes and a longer self-check.
+
+More skills by the same creator: https://www.agensi.io/creators/yosef
 
 ## Licence
 MIT
