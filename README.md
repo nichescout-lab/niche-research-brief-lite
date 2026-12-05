@@ -12,6 +12,8 @@ Instead of guessing what sells, it reads the platform's own pages and records ex
 ## Install
 Copy `SKILL.md` into a folder named `niche-research-brief-lite` in your agent's skills directory.
 
+Or install it as a free skill on Agensi: https://www.agensi.io/skills/niche-research-brief-lite
+
 ## Try it
 - "Which coloring book niches should I test first on Etsy?"
 - "Check Arabic voice-over services on two platforms."
